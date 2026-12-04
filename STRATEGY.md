@@ -47,7 +47,7 @@ down) instead of betting on one.
 
 ## Backtest (practice window, exact integer replay of the ledger rules)
 
-- Score **1.0119 BTC**, final **1.0294 BTC**, worst drawdown **1.70%**,
+- Score **1.0143 BTC**, final **1.0318 BTC**, worst drawdown **1.70%**,
   10 filled trades, 0 rejected orders.
 - Same strategy on synthetic random-walk / regime windows (flat, uptrend,
   downtrend): mean score ≈ 0.99, worst ≈ 0.94 — against ≈ 0.94 / 0.74
@@ -57,7 +57,7 @@ down) instead of betting on one.
 ## Parameters
 
 `midLb 8, longLb 24, entryMid +1.0%, entryLong +2.5%, exitLong −1.5%,
-trail 3%, hardStop 4%, firstBuy 20%, addBuy 20% (after 8 steps, +1% in
+trail 3%, hardStop 4%, firstBuy 20%, addBuy 20% (after 4 steps, +1% in
 profit), maxAssets 2, portfolio drawdown guard 4%, cooldown 8 steps,
 no entries in the last 12 steps.` They sit in the middle of a flat
 plateau across the practice and synthetic windows — the result barely
